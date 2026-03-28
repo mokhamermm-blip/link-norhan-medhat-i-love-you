@@ -1,0 +1,35 @@
+body{
+background-color: antiquewhite;
+}
+.section1{
+background-image:url(download.jpg) ;
+background-repeat: no-repeat;
+background-position:center center;
+background-size:cover;
+display: flex;
+text-align: center;
+justify-content:center ;
+}
+div{
+background-color: hsla(293, 98%, 56%, 0.7);
+border: 2px gold solid;
+border-radius: 20px;
+margin-top: 20px;
+margin-bottom: 20px;
+}
+div img{
+border: 2px solid gold;
+border-radius: 50%;
+margin-top: 20px;
+}
+div h1{
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    color: gold;
+    margin-left: 20px;
+    margin-right: 20px;
+
+}
+div h2{
+    color: goldenrod;
+}
